@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uz">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Auth</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+</head>
+
+<body class="min-h-screen bg-gray-100 flex items-center justify-center p-4">
+
+    <div class="w-full max-w-md bg-white rounded-2xl shadow-lg p-6">
+        <h1 id="title" class="text-2xl font-semibold text-center">Login</h1>
+
+        <form id="loginForm" class="mt-6 grid gap-3">
+            <input id="loginPhone" type="tel" placeholder="PhoneNumber" value="+998"
+                class="w-full border rounded-xl px-4 h-12 outline-none focus:border-blue-500" />
+            <input id="loginPassword" type="password" placeholder="Password"
+                class="w-full border rounded-xl px-4 h-12 outline-none focus:border-blue-500" />
+            <button type="submit"
+                class="w-full h-12 rounded-xl bg-blue-600 text-white font-medium hover:bg-blue-700 transition">
+                Login
+            </button>
+        </form>
+
+        <form id="registerForm" class="mt-6 grid gap-3">
+            <input id="regFullname" type="text" placeholder="Full Name"
+                class="w-full border rounded-xl px-4 h-12 outline-none focus:border-blue-500" />
+            <input id="regPhone" type="tel" placeholder="PhoneNumber" value="+998"
+                class="w-full border rounded-xl px-4 h-12 outline-none focus:border-blue-500" />
+            <input id="regPassword" type="password" placeholder="Password"
+                class="w-full border rounded-xl px-4 h-12 outline-none focus:border-blue-500" />
+            <button type="submit"
+                class="w-full h-12 rounded-xl bg-emerald-600 text-white font-medium hover:bg-emerald-700 transition">
+                Register
+            </button>
+        </form>
+
+        <!-- SWITCH -->
+        <div class="mt-4 text-sm text-center">
+            <span id="toRegister" class="">Hisobingiz yo‘qmi?
+                <button class="text-blue-600 underline ml-1">Ro‘yxatdan o‘ting</button>
+            </span>
+            <span id="toLogin" class="hidden">Hisobingiz bormi?
+                <button class="text-blue-600 underline ml-1">Login qiling</button>
+            </span>
+        </div>
+    </div>
+
+    <script src="./auth.js"></script>
+</body>
+
+</html>
